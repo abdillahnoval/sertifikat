@@ -1,4 +1,5 @@
-// js/db_sertifikat.js
+// js/db_sertifikat.js (SMART LOGIC)
+
 const defaultData = [
     {
         "id": "CERT-1779217518799",
@@ -405,13 +406,20 @@ const defaultData = [
         "base_url_validasi": "https://sertifikatpgrisitubondo.netlify.app/ceksertifikat.html?id=",
         "thumbnail": "thumbnail/PGRI Power.png",
         "link_download": "unduh.html",
-        "template_img": "draf/default.pdf",
-        "google_sheet_url": "",
+        "template_img": "draf/sertifikat5.pdf",
+        "google_sheet_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRwG6yDttA7INDG9IuZpT5N2tt-t7VKwgjoBfpEyx3_EKZGyP7uL5r9WRDv53N7efhdipjle99KxTJt/pub?gid=0&single=true&output=csv",
         "layout": []
     }
 ];
-var dbSertifikat = defaultData;
+
+// --- LOGIKA PEMILIHAN DATA OTOMATIS ---
+var dbSertifikat = defaultData; 
+
 if (typeof window !== 'undefined' && window.location.href.indexOf('setting.html') > -1) {
     const local = localStorage.getItem('dbSertifikat_draft');
-    if (local) { try { dbSertifikat = JSON.parse(local); } catch(e){} }
+    if (local) dbSertifikat = JSON.parse(local);
+}
+
+function simpanKeStorage() {
+    localStorage.setItem('dbSertifikat_draft', JSON.stringify(dbSertifikat));
 }
