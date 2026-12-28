@@ -408,7 +408,77 @@ const defaultData = [
         "link_download": "unduh.html",
         "template_img": "draf/sertifikat5.pdf",
         "google_sheet_url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRwG6yDttA7INDG9IuZpT5N2tt-t7VKwgjoBfpEyx3_EKZGyP7uL5r9WRDv53N7efhdipjle99KxTJt/pub?gid=0&single=true&output=csv",
-        "layout": []
+        "layout": [
+            {
+                "id": 1798461857016,
+                "type": "qr",
+                "x": 205,
+                "y": 741,
+                "size": 60,
+                "color": "#000000",
+                "_hitbox": {
+                    "x": 400.00000000000017,
+                    "y": 1472.0000000000007,
+                    "w": 140.00000000000006,
+                    "h": 140.00000000000006
+                },
+                "_resizeBox": {
+                    "x": 702.0000000000005,
+                    "y": 2095.6000000000013,
+                    "size": 26.000000000000014
+                }
+            },
+            {
+                "id": 1798461976987,
+                "type": "text",
+                "x": 297.75,
+                "y": 328,
+                "size": 25,
+                "color": "#217fd6",
+                "text": "<<Nama Peserta>>",
+                "font": "Poppins",
+                "align": "center",
+                "bold": true,
+                "italic": false,
+                "underline": false,
+                "_hitbox": {
+                    "x": 348.2000732421877,
+                    "y": 621.0000000000003,
+                    "w": 494.599853515625,
+                    "h": 70.00000000000003
+                },
+                "_resizeBox": {
+                    "x": 589.9599548339845,
+                    "y": 483.7000000000001,
+                    "size": 14.000000000000004
+                }
+            },
+            {
+                "id": 1798462067115,
+                "type": "text",
+                "x": 297.75,
+                "y": 361,
+                "size": 14,
+                "color": "#000000",
+                "text": "<<Instansi>> - <<Kecamatan>>",
+                "font": "Poppins",
+                "align": "center",
+                "bold": false,
+                "italic": false,
+                "underline": false,
+                "_hitbox": {
+                    "x": 372.6300964355471,
+                    "y": 698.0000000000003,
+                    "w": 445.73980712890625,
+                    "h": 48.00000000000002
+                },
+                "_resizeBox": {
+                    "x": 818.3699035644534,
+                    "y": 746.0000000000003,
+                    "size": 20.000000000000007
+                }
+            }
+        ]
     }
 ];
 
