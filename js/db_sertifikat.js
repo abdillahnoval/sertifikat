@@ -1,5 +1,4 @@
-// js/db_sertifikat.js (SMART LOGIC)
-
+// js/db_sertifikat.js
 const defaultData = [
     {
         "id": "CERT-1779217518799",
@@ -9,7 +8,7 @@ const defaultData = [
         "instansi_nara": "Guru Besar Universitas Jember",
         "tgl_mulai": "2026-05-12",
         "tgl_selesai": "2026-05-20",
-        "status": "Nonaktif",
+        "status": "Aktif",
         "base_url_validasi": "https://sertifikatpgrisitubondo.netlify.app/ceksertifikat.html?id=",
         "thumbnail": "thumbnail/EDPSTEM.png",
         "link_download": "unduh.html",
@@ -87,7 +86,6 @@ const defaultData = [
             }
         ]
     },
-    
     {
         "id": "CERT-001",
         "judul": "Workshop Pemanfaatan Koding dan Artificial Intelligence (AI) dalam Pembelajaran Mendalam",
@@ -394,17 +392,26 @@ const defaultData = [
         "template_img": "draf/default.pdf",
         "google_sheet_url": "",
         "layout": []
+    },
+    {
+        "id": "CERT-1798460683976",
+        "judul": "Bimtek PGRI Power “Mengakselerasi Tranformasi Pendidikan Indonesia di Era AI”",
+        "deskripsi": "Kegiatan Bimtek PGRI POWER “Mengakselerasi Transformasi Pendidikan Indonesia di Era AI” merupakan program peningkatan kompetensi guru dalam menghadapi perkembangan teknologi dan transformasi pendidikan di era kecerdasan artifisial (AI). Kegiatan ini dilaksanakan melalui pembelajaran selama 30 JP yang mencakup penguatan literasi AI, pemanfaatan teknologi AI untuk mendukung profesionalisme guru dan peningkatan kualitas pembelajaran, penguasaan computational thinking dan koding, serta pengembangan inovasi pembelajaran berbasis AI dan koding melalui praktik dan proyek. Melalui kegiatan ini, peserta diharapkan mampu mengintegrasikan teknologi secara kreatif, efektif, dan bertanggung jawab serta menghasilkan karya inovasi pembelajaran yang dapat diimplementasikan di satuan pendidikan.",
+        "narasumber": "James Frans Tomasouw, S.Kom., M.Kom.",
+        "instansi_nara": "Smart Learning & Character Center PB PGRI",
+        "tgl_mulai": "2026-09-17",
+        "tgl_selesai": "2026-10-21",
+        "status": "Aktif",
+        "base_url_validasi": "https://sertifikatpgrisitubondo.netlify.app/ceksertifikat.html?id=",
+        "thumbnail": "thumbnail/PGRI Power.png",
+        "link_download": "unduh.html",
+        "template_img": "draf/default.pdf",
+        "google_sheet_url": "",
+        "layout": []
     }
 ];
-
-// --- LOGIKA PEMILIHAN DATA OTOMATIS ---
-var dbSertifikat = defaultData; 
-
+var dbSertifikat = defaultData;
 if (typeof window !== 'undefined' && window.location.href.indexOf('setting.html') > -1) {
     const local = localStorage.getItem('dbSertifikat_draft');
-    if (local) dbSertifikat = JSON.parse(local);
-}
-
-function simpanKeStorage() {
-    localStorage.setItem('dbSertifikat_draft', JSON.stringify(dbSertifikat));
+    if (local) { try { dbSertifikat = JSON.parse(local); } catch(e){} }
 }
